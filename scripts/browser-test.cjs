@@ -183,6 +183,28 @@ const ok = (n) => { grupos.push(n); process.stdout.write('  ok  ' + n + '\n'); }
   }
   ok('contraste AAA (≥7:1) do corpo nos 3 temas: dark, papel, sépia');
 
+  // --- 13b. traço das figuras legível nos 3 temas (o fundo da figura é escuro sempre) ---
+  for (const t of ['dark', 'papel', 'sepia']) {
+    await page.evaluate(th => document.documentElement.setAttribute('data-theme', th), t);
+    await page.waitForTimeout(700);
+    const f = await page.evaluate(() => {
+      const el = document.querySelector('.figstage');
+      const hex = getComputedStyle(document.documentElement).getPropertyValue('--figbg1').trim().replace('#', '');
+      const b = [0, 2, 4].map(i => parseInt(hex.substr(i, 2), 16));
+      return { fg: getComputedStyle(el).color, bg: 'rgb(' + b.join(', ') + ')' };
+    });
+    const lum = s => {
+      const [r, g, b] = s.match(/\d+/g).slice(0, 3).map(Number).map(v => {
+        const c = v / 255;
+        return c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4);
+      });
+      return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+    };
+    const ratio = (() => { const a = lum(f.fg) + 0.05, b = lum(f.bg) + 0.05; return a > b ? a / b : b / a; })();
+    assert.ok(ratio >= 4.5, 'traço da figura invisível no tema ' + t + ': ' + ratio.toFixed(2));
+  }
+  ok('traço das figuras legível nos 3 temas (fundo da figura é escuro em todos)');
+
   // --- 14. glossário sob demanda ---
   const g = await page.locator('.gterm').count();
   assert.ok(g >= 7, 'apenas ' + g + ' termos de glossário no curso inteiro');

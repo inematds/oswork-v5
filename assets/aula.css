@@ -469,3 +469,14 @@ html{overflow-x:clip}
    nenhuma cor nova declarada (V5-DESIGN §1). Papel e dark já passam e ficam intocados. */
 html[data-theme="sepia"] .col p,
 html[data-theme="sepia"] .col li{color:var(--ink)}
+
+
+/* --- adição v5/oswork: tinta das figuras nos temas claros ---
+   --figbg1/--figbg2 permanecem ESCUROS nos 3 temas (papel e sépia incluídos), mas
+   currentColor dentro das caixas de figura segue --ink, que vira tinta escura no claro.
+   Medido: contraste 1,10 no papel e 1,36 no sépia — o traço some. A superfície é escura
+   sempre, então a tinta dentro dela também é sempre clara. Reusa o valor de --ink do tema
+   dark; nenhuma cor nova no sistema. */
+:root{--figink:#ECE6D9}
+.figstage,.colfig,.mobfig{color:var(--figink)}
+.colfig figcaption{color:rgba(236,230,217,.62)}

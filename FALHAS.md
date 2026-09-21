@@ -5,6 +5,8 @@ Mais recente no topo.
 
 | data | o que quebrou | menor correção | prompt \| infra |
 |---|---|---|---|
+| 2026-09-21 | traços das figuras invisíveis nos temas papel e sépia: fundo da caixa de figura é escuro nos 3 temas, mas currentColor segue --ink e vira escuro no claro (contraste medido 1,10 e 1,36) | token `--figink` claro aplicado a `.figstage`, `.colfig` e `.mobfig` | infra |
+| 2026-09-21 | browser-test media contraste só do texto do corpo, então não pegou a falha acima | novo grupo de verificação: contraste do traço da figura nos 3 temas | prompt |
 | 2026-09-21 | tema sépia com contraste 6,52:1 no corpo (AAA exige 7:1) — defeito herdado do aula.css da skill | usar `--ink` no lugar de `--ink-soft` só no sépia; token existente, nenhuma cor nova | infra |
 | 2026-09-21 | browser-test media contraste no meio da `transition:background .3s` do body e lia o blend como cor do tema | esperar 700ms após trocar `data-theme` antes de medir | prompt |
 | 2026-09-21 | browser-test calculava luminância sem linearização sRGB, dando razões de contraste erradas | aplicar a fórmula WCAG (gama) em vez da média direta dos canais | prompt |
