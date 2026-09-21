@@ -1,0 +1,14 @@
+# Falhas — OSWork v5
+
+Uma linha por falha real: data, o que quebrou, a menor correção, e se era PROMPT ou INFRA.
+Mais recente no topo.
+
+| data | o que quebrou | menor correção | prompt \| infra |
+|---|---|---|---|
+| 2026-09-21 | tema sépia com contraste 6,52:1 no corpo (AAA exige 7:1) — defeito herdado do aula.css da skill | usar `--ink` no lugar de `--ink-soft` só no sépia; token existente, nenhuma cor nova | infra |
+| 2026-09-21 | browser-test media contraste no meio da `transition:background .3s` do body e lia o blend como cor do tema | esperar 700ms após trocar `data-theme` antes de medir | prompt |
+| 2026-09-21 | browser-test calculava luminância sem linearização sRGB, dando razões de contraste erradas | aplicar a fórmula WCAG (gama) em vez da média direta dos canais | prompt |
+| 2026-09-21 | cliques do browser-test bloqueados pelo scrim do onboarding na primeira visita | helper `fecharPaineis()` removendo `.on` de painéis e scrim após cada carga | prompt |
+| 2026-09-21 | Aula 1 repetia metáfora, `why` e enquadramento "três partes" do curso ia-do-zero (clone estrutural) | trocar metáfora para ordem de serviço, reescrever o why e as duas cenas da gestora | prompt |
+| 2026-09-21 | persona "Marta" da Aula 2 é a mesma gestora de RH de agi-ready e ia-do-zero | renomear para Sílvia (inédita nos cursos anteriores) | prompt |
+| 2026-09-21 | validate.py acusou "figura sem legenda" e ".termdemo presente" na Aula 1, ambos falsos positivos | regex `fig` casava `figstage` → ancorar em `class="fig"\|"fig on"`; varredura de termdemo ignorando comentários HTML | prompt |
