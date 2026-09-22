@@ -49,3 +49,25 @@ já montada dentro de `curso.html` — `build.py` sobrescreve.
 
 Por git, GitHub Pages na raiz de `main`. Não usar Vercel. Publicar = commit + push;
 o deploy não é responsabilidade deste repo.
+
+## Idiomas (EN e ES) — a partir de 22/09/2026
+
+PT na raiz, inglês em `en/`, espanhol em `es/`. Progresso e cartões **isolados por
+idioma** (`oswork5-en` / `oswork5-es`): os cartões guardam o texto no estado do aluno.
+
+```bash
+python3 scripts/build.py             # PT primeiro (monta curso.html)
+python3 scripts/i18n_extract.py      # 810 unidades, ~12.850 palavras
+python3 scripts/i18n_translate.py    # OpenRouter + gpt-5.4-nano, cache em i18n/
+python3 scripts/i18n_repair.py       # espaço de borda e markup inventado
+python3 scripts/build_locales.py     # monta en/ e es/ e insere o seletor nas 6 páginas
+python3 scripts/validate-locales.py  # paridade com o PT + jargão traduzido + seletor
+node scripts/browser-locales.cjs     # navegador nos dois idiomas
+```
+
+**A ordem importa:** `build_locales.py` roda **depois** de `build.py`, porque `build.py`
+reescreve `curso.html` inteiro e apagaria o seletor de idioma. Os dois são idempotentes.
+
+Quatro superfícies traduzidas, não uma: HTML · rótulos do motor (recortados por
+deslocamento, cópia local por idioma em `<lang>/assets/curso.js`) · rótulos gerados por
+`content:` no CSS (`<lang>/assets/i18n.css`) · texto dentro dos SVG.

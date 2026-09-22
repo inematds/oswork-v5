@@ -195,6 +195,10 @@ def checa_aula(num, view, tipo_esperado=None):
             falha(f"{p}: manifesto diz steps={ksaid}, o real é {k}")
         if tipo_esperado and tipo != tipo_esperado:
             falha(f"{p}: manifesto diz tipo={tipo}, currículo diz {tipo_esperado}")
+        # o manifesto nao pode mentir: o tempo citado nele tem de ser o real
+        mt = re.search(r'data-tempo="(\d+)min"', corpo)
+        if mt and declarado and int(mt.group(1)) != declarado:
+            falha(f"{p}: manifesto cita data-tempo={mt.group(1)}min, o real é {declarado}min")
         if "[AUSENTE]" in corpo:
             falha(f"{p}: manifesto tem [AUSENTE]")
         itens = ["promise", "why", "tempo", "exemplo-profissao", "apoio-visual",
