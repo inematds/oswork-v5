@@ -1,5 +1,10 @@
 # Changelog — OSWork v5
 
+## 1.0.1 — 2026-09-24
+
+- Nome visível passa a ser "OSWork v5" (título das páginas, marca da barra, landing e
+  rodapés das aulas) em PT, EN e ES, igual ao card do portal. Texto das aulas intacto.
+
 ## 1.0.0 — 2026-09-21
 
 Primeira edição. Curso OSWork adaptado do público técnico (edição v2, repo `oswork`)

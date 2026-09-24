@@ -808,5 +808,14 @@
   "Arquivo inválido.": "Invalid file.",
   "Zerar todo o progresso do curso?": "Reset all course progress?",
   "<div class=\"ti-block\"><span class=\"ti-num\" id=\"jtinvest\">~0min</span><span class=\"ti-lbl\">investido</span></div>": "<div class=\"ti-block\"><span class=\"ti-num\" id=\"jtinvest\">~0min</span><span class=\"ti-lbl\">invested</span></div>",
-  "<div class=\"ti-block\"><span class=\"ti-num\" id=\"jtrest\">~0min</span><span class=\"ti-lbl\">restante</span></div></div></div>": "<div class=\"ti-block\"><span class=\"ti-num\" id=\"jtrest\">~0min</span><span class=\"ti-lbl\">remaining</span></div></div></div>"
+  "<div class=\"ti-block\"><span class=\"ti-num\" id=\"jtrest\">~0min</span><span class=\"ti-lbl\">restante</span></div></div></div>": "<div class=\"ti-block\"><span class=\"ti-num\" id=\"jtrest\">~0min</span><span class=\"ti-lbl\">remaining</span></div></div></div>",
+  "OSWork v5 · Organize seu ambiente de IA · INEMA.CLUB PRO": "OSWork v5 · Organize your AI environment · INEMA.CLUB PRO",
+  "OSWork v5": "OSWork v5",
+  "OSWork v5 · INEMA.CLUB PRO": "OSWork v5 · INEMA.CLUB PRO",
+  "Aula 1 · OSWork v5 · INEMA.CLUB PRO": "Lesson 1 · OSWork v5 · INEMA.CLUB PRO",
+  "Aula 2 · OSWork v5 · INEMA.CLUB PRO": "Lesson 2 · OSWork v5 · INEMA.CLUB PRO",
+  "Aula 3 · OSWork v5 · INEMA.CLUB PRO": "Lesson 3 · OSWork v5 · INEMA.CLUB PRO",
+  "Aula 4 · OSWork v5 · INEMA.CLUB PRO": "Lesson 4 · OSWork v5 · INEMA.CLUB PRO",
+  "Aula 6 · OSWork v5 · INEMA.CLUB PRO": "Lesson 6 · OSWork v5 · INEMA.CLUB PRO",
+  "Aula 7 · OSWork v5 · INEMA.CLUB PRO": "Lesson 7 · OSWork v5 · INEMA.CLUB PRO"
 }

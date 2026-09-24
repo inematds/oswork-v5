@@ -248,8 +248,8 @@ def main():
             fh.write(f'<!doctype html>\n<html lang="{lang}">\n<head>\n<meta charset="utf-8">\n'
                      f'<meta http-equiv="refresh" content="0; url=landing.html">\n'
                      f'<link rel="canonical" href="landing.html">\n'
-                     f'<title>OSWork Quick</title>\n</head>\n<body>\n'
-                     f'<p><a href="landing.html">OSWork Quick</a></p>\n</body>\n</html>\n')
+                     f'<title>OSWork v5</title>\n</head>\n<body>\n'
+                     f'<p><a href="landing.html">OSWork v5</a></p>\n</body>\n</html>\n')
         print(f"{lang}/: curso.html, landing.html, index.html, assets/curso.js")
 
     # o PT também precisa do seletor: sem ele, quem chega pela página em português

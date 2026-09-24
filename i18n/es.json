@@ -808,5 +808,14 @@
   "application/json": "application/json",
   "Arquivo inválido.": "Archivo inválido.",
   "Zerar todo o progresso do curso?": "¿Borrar todo el progreso del curso?",
-  "<div class=\"block\"><p class=\"lbl\">Cart&otilde;es</p><p class=\"stat\"><span id=\"jcards\">0</span><small>cart&otilde;es</small></p>": "<div class=\"block\"><p class=\"lbl\">Tarjetas</p><p class=\"stat\"><span id=\"jcards\">0</span><small>tarjetas</small></p>"
+  "<div class=\"block\"><p class=\"lbl\">Cart&otilde;es</p><p class=\"stat\"><span id=\"jcards\">0</span><small>cart&otilde;es</small></p>": "<div class=\"block\"><p class=\"lbl\">Tarjetas</p><p class=\"stat\"><span id=\"jcards\">0</span><small>tarjetas</small></p>",
+  "OSWork v5 · Organize seu ambiente de IA · INEMA.CLUB PRO": "OSWork v5 · Organiza tu entorno de IA · INEMA.CLUB PRO",
+  "OSWork v5": "OSWork v5",
+  "OSWork v5 · INEMA.CLUB PRO": "OSWork v5 · INEMA.CLUB PRO",
+  "Aula 1 · OSWork v5 · INEMA.CLUB PRO": "Lección 1 · OSWork v5 · INEMA.CLUB PRO",
+  "Aula 2 · OSWork v5 · INEMA.CLUB PRO": "Lección 2 · OSWork v5 · INEMA.CLUB PRO",
+  "Aula 3 · OSWork v5 · INEMA.CLUB PRO": "Lección 3 · OSWork v5 · INEMA.CLUB PRO",
+  "Aula 4 · OSWork v5 · INEMA.CLUB PRO": "Lección 4 · OSWork v5 · INEMA.CLUB PRO",
+  "Aula 6 · OSWork v5 · INEMA.CLUB PRO": "Lección 6 · OSWork v5 · INEMA.CLUB PRO",
+  "Aula 7 · OSWork v5 · INEMA.CLUB PRO": "Lección 7 · OSWork v5 · INEMA.CLUB PRO"
 }
